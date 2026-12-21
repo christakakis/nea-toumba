@@ -2,7 +2,7 @@
 
 An interactive 3D visualization of the proposed new Toumba Stadium in Thessaloniki, Greece. It runs in the browser, on desktop and mobile, in Greek and English.
 
-**[Open the visualization](https://christakakis.github.io/toumba/)**
+**[Open the visualization](https://christakakis.github.io/nea-toumba/)**
 
 ## About
 
