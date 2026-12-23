@@ -1,0 +1,21 @@
+{
+  "name": "nea-toumba",
+  "version": "12.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "node tools/check-tour.mjs && node tools/check-plaza.mjs && node tools/check-eagle.mjs && node tools/check-gate.mjs && node tools/check-designs.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
